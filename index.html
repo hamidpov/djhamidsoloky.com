@@ -1,109 +1,308 @@
-
-<html lang=“en”>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset=“UTF-8”>
-<meta name=“viewport” content=“width=device-width, initial-scale=1.0”>
-<title>HAMIDPOV | Official Website</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HAMIDPOV | Official</title>
+
 <style>
-*{box-sizing:border-box}
-body{
+* {
 margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body {
 background:#080808;
-color:white;
+color:#fff;
 font-family:Arial,sans-serif;
 }
-header{
-padding:28px 8%;
+
+header {
+height:85px;
+padding:0 8%;
 display:flex;
-justify-content:space-between;
 align-items:center;
+justify-content:space-between;
 border-bottom:1px solid #222;
 }
-.logo{font-size:27px;font-weight:900;letter-spacing:3px}
-nav a{
-color:#aaa;text-decoration:none;
-margin-left:20px;font-size:13px;
+
+.logo {
+font-size:27px;
+font-weight:900;
+letter-spacing:4px;
 }
-.hero{
-padding:110px 8% 90px;
-background:linear-gradient(90deg,#111,#080808);
+
+.logo span {
+color:#888;
 }
-.hero h1{font-size:65px;margin:0;letter-spacing:4px}
-.hero p{color:#999;font-size:15px}
-.btn{
-display:inline-block;
-background:white;color:black;
-padding:14px 25px;
+
+nav a {
+color:#aaa;
 text-decoration:none;
-margin-top:20px;font-weight:bold;
+margin-left:25px;
+font-size:12px;
+letter-spacing:2px;
 }
-section{padding:55px 8%}
-h2{font-size:26px;letter-spacing:2px}
-.card{
-background:#141414;
+
+nav a:hover {
+color:white;
+}
+
+.hero {
+min-height:570px;
+padding:130px 10%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+background:
+radial-gradient(ellipse at 80% 50%,#292929 0%,transparent 55%),
+linear-gradient(120deg,#111,#080808);
+}
+
+.tag {
+color:#aaa;
+letter-spacing:5px;
+font-size:11px;
+margin-bottom:25px;
+}
+
+.hero h1 {
+font-size:clamp(55px,10vw,110px);
+letter-spacing:8px;
+font-weight:900;
+}
+
+.hero p {
+color:#999;
+letter-spacing:4px;
+margin-top:15px;
+}
+
+.button {
+display:inline-block;
+width:max-content;
+margin-top:35px;
+padding:16px 30px;
+background:#fff;
+color:#000;
+text-decoration:none;
+font-size:12px;
+font-weight:bold;
+letter-spacing:2px;
+transition:.3s;
+}
+
+.button:hover {
+background:#aaa;
+transform:translateY(-3px);
+}
+
+section {
+padding:90px 10%;
+}
+
+.section-title {
+font-size:30px;
+letter-spacing:4px;
+margin-bottom:12px;
+}
+
+.subtitle {
+color:#777;
+font-size:13px;
+margin-bottom:35px;
+}
+
+.grid {
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:22px;
+}
+
+.card {
+background:#121212;
+border:1px solid #242424;
 padding:22px;
-margin:15px 0;
+transition:.3s;
+}
+
+.card:hover {
+transform:translateY(-6px);
+border-color:#666;
+}
+
+.cover {
+height:190px;
+background:
+linear-gradient(135deg,#333,#101010);
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:28px;
+font-weight:900;
+letter-spacing:4px;
+margin-bottom:22px;
+}
+
+.card h3 {
+font-size:17px;
+letter-spacing:2px;
+}
+
+.card p {
+color:#777;
+font-size:12px;
+margin:12px 0;
+}
+
+audio {
+width:100%;
+margin-top:12px;
+}
+
+.price {
+font-size:22px;
+margin:18px 0;
+font-weight:bold;
+}
+
+.small-button {
+display:inline-block;
+padding:12px 18px;
+background:#fff;
+color:#000;
+text-decoration:none;
+font-size:11px;
+font-weight:bold;
+letter-spacing:1px;
+}
+
+.services {
+background:#101010;
+}
+
+.service-card {
+padding:30px;
+background:#171717;
 border:1px solid #292929;
 }
-.card p{color:#aaa}
-.price{color:white;font-weight:bold}
-footer{
-padding:30px;text-align:center;
-color:#777;border-top:1px solid #222;
+
+.service-card h3 {
+margin-bottom:15px;
+letter-spacing:2px;
 }
-@media(max-width:600px){
-.hero h1{font-size:39px}
-header{padding:20px 5%}
-nav a{margin-left:8px;font-size:11px}
-section{padding:35px 5%}
+
+.service-card p {
+color:#888;
+line-height:1.8;
+font-size:13px;
+}
+
+.contact {
+text-align:center;
+background:linear-gradient(180deg,#101010,#080808);
+}
+
+.contact h2 {
+font-size:40px;
+letter-spacing:4px;
+}
+
+.contact p {
+color:#888;
+margin-top:15px;
+}
+
+footer {
+padding:35px;
+text-align:center;
+border-top:1px solid #222;
+color:#666;
+font-size:11px;
+letter-spacing:2px;
+}
+
+@media(max-width:650px) {
+header {
+padding:0 5%;
+}
+
+.logo {
+font-size:20px;
+}
+
+nav a {
+margin-left:9px;
+font-size:9px;
+}
+
+.hero {
+padding:100px 7%;
+min-height:470px;
+}
+
+section {
+padding:65px 7%;
+}
+
+.contact h2 {
+font-size:30px;
+}
 }
 </style>
 </head>
+
 <body>
+
 <header>
-<div class=“logo”>HAMIDPOV.</div>
+<div class="logo">HAMID<span>POV.</span></div>
+
 <nav>
-<a href=“#remixes”>REMIXES</a>
-<a href=“#beats”>BEATS</a>
-<a href=“#services”>SERVICES</a>
+<a href="#music">MUSIC</a>
+<a href="#beats">BEATS</a>
+<a href="#services">SERVICES</a>
 </nav>
 </header>
-<div class=“hero”>
-<h1>HAMIDPOV</h1>
-<p>DJ • PRODUCER • REMIX ARTIST</p>
-<a class=“btn” href=“#remixes”>EXPLORE MUSIC</a>
+
+<div class="hero">
+<div class="tag">OFFICIAL WEBSITE</div>
+
+<h1>HAMIDPOV.</h1>
+
+<p>DJ / PRODUCER / REMIX ARTIST</p>
+
+<a href="#music" class="button">DISCOVER MUSIC ↗</a>
 </div>
-<section id=“remixes”>
-<h2>MY REMIXES</h2>
-<div class=“card”>
+
+<section id="music">
+
+<h2 class="section-title">LATEST REMIXES</h2>
+<p class="subtitle">Listen to my latest productions.</p>
+
+<div class="grid">
+
+<div class="card">
+<div class="cover">ADRO</div>
+<h3>ADRO</h3>
+<p>REMIX BY DJ HAMID SOLOKY</p>
+<audio controls></audio>
+</div>
+
+<div class="card">
+<div class="cover">SOOKOT02</div>
 <h3>SOOKOT02</h3>
-<p>Remix by DJ Hamid Soloky</p>
-<audio controls style=“width:100%”></audio>
+<p>REMIX BY DJ HAMID SOLOKY</p>
+<audio controls></audio>
+</div>
+
 </div>
 </section>
-<section id=“beats”>
-<h2>BEATS</h2>
-<div class=“card”>
-<h3>BEAT #01</h3>
-<p>Preview coming soon</p>
-<div class=“price”>Price: Contact me</div>
-</div>
-</section>
-<section id=“services”>
-<h2>SERVICES</h2>
-<div class=“card”>
-<h3>Mix & Mastering</h3>
-<div class=“price”>Contact for price</div>
-</div>
-<div class=“card”>
-<h3>Beat Making</h3>
-<div class=“price”>Contact for price</div>
-</div>
-</section>
-<footer>
-HAMIDPOV © 2027
-<br><br>
-Telegram: @hamidpov
-</footer>
-</body>
-</html>
+
+<section id="beats">
+
+<h2 class="section-title">BEATS STORE</h2>
+<p class="subtitle">Find your next sound.</p>
+
+<div class="grid">
